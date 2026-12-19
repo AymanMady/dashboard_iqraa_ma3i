@@ -1,0 +1,19 @@
+indicateur,libelle_ar,valeur
+exemplaires,نسخة,4047
+titres,عنوان,3419
+auteurs,مؤلف,2580
+categories,قسم,28
+part_arabe,نسبة الكتب العربية,0.909
+prets_total_categories,إعارة (حسب الأقسام),2796
+prets_total_mois,إعارة (حسب الأشهر),2942
+prets_total_jours,إعارة (حسب الأيام),2942
+prets_par_livre,إعارة لكل كتاب,0.69
+prets_mois_2024,متوسط الإعارات الشهري 2024,97.8
+prets_mois_2025,متوسط الإعارات الشهري 2025,74.6
+prets_mois_2026,متوسط الإعارات الشهري 2026,91.5
+duree_mediane_jours,المدة الوسيطة للإعارة (يوم),14.0
+part_plus_30_jours,إعارات تتجاوز 30 يوما,0.233
+titres_3_exemplaires_plus,عنوان بثلاث نسخ أو أكثر,64
+series_incompletes,سلسلة ناقصة,35
+fiches_a_verifier,بطاقة تحتاج مراجعة,143
+date_donnees,تاريخ البيانات,2026-10-17
